@@ -1,0 +1,10 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MoEco - تحميل التطبيق</title>
+<style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:linear-gradient(180deg,#0b6b54,#03352b);color:#fff;padding:24px}.c{max-width:420px;width:100%;text-align:center}h1{margin:0 0 8px;font-size:26px}p{line-height:1.7;opacity:.92;font-size:15px}a.b{display:block;margin:20px 0 10px;padding:16px;border-radius:14px;background:#fff;color:#0b6b54;font-weight:800;font-size:18px;text-decoration:none}small{opacity:.8;display:block;line-height:1.7}</style></head><body><div class="c">
+<h1>MoEco</h1>
+<p>تطبيق أندرويد. أنزل الملف وافتحه، ولو الموبايل سأل عن "مصادر غير معروفة" اسمح مرة واحدة لمتصفحك.</p>
+<a class="b" id="dl" href="moeco.apk">تحميل التطبيق (APK)</a>
+<small id="v">جاري قراءة رقم النسخة…</small>
+<small>بياناتك كلها محفوظة على موبايلك. التحديث بيتثبت فوق النسخة القديمة.</small>
+</div>
+<script>fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(j=>{document.getElementById('v').textContent='النسخة '+j.versionName+' (بناء '+j.versionCode+') - '+Math.round(j.size/1048576)+' ميجا'}).catch(()=>{document.getElementById('v').textContent=''})</script>
+</body></html>
